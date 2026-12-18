@@ -1,0 +1,9 @@
+check,grade,segments,miles,same
+freeway route number,A,6630,986.5815,0.9922
+freeway route number,B,126,19.78,0.8651
+freeway route number,C,46,13.5279,0.7174
+freeway route number,all,6802,1019.8894,0.9879
+street name,A,90859,6290.3542,0.9815
+street name,B,4118,234.6585,0.8822
+street name,C,512,86.6229,0.7754
+street name,all,95489,6611.6357,0.9761

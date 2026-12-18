@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aadt-to-roads"
+version = "0.1.0"
+description = "Attach AADT traffic counts (HPMS, Caltrans) to road segments in Python, split two-way volumes by direction and measure the match quality."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "lovedata83" }]
+keywords = ["AADT", "HPMS", "traffic counts", "traffic volume", "map matching", "conflation", "road network"]
+dependencies = ["geopandas>=1.0", "numpy>=1.26", "pandas>=2.2", "pyarrow>=15", "requests>=2.31", "shapely>=2.0"]
+
+[project.urls]
+Repository = "https://github.com/lovedata1983-hash/aadt-to-roads"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aadt_to_roads"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "DATA_LICENSE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 180
+indent-width = 2
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+
+[tool.ruff.format]
+quote-style = "single"
