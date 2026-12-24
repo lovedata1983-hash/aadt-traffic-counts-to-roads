@@ -176,3 +176,4 @@ Related: [road-network-geoparquet](https://github.com/lovedata1983-hash/road-net
 - [TomTom Historical Traffic Volumes documentation](https://docs.tomtom.com/historical-traffic-volumes/documentation/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=aadt-traffic-counts-to-roads)
 - [road-network-geoparquet: a road network with AADT to test on](https://github.com/lovedata1983-hash/road-network-geoparquet)
 - [awesome-traffic-data: where to get traffic, crash and flow data](https://github.com/lovedata1983-hash/awesome-traffic-data)
+- [road-risk-features: traffic exposure per road segment for auto insurance pricing](https://github.com/lovedata1983-hash/road-risk-features)
